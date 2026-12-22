@@ -96,7 +96,7 @@
         "name": "日本語",
         "flag": "🇯🇵"
     },
-    "os.name": "Yumi Co. Star OS 99 Second Edition Beta 2",
+    "os.name": "Yumi Co. Star OS 99 Second Edition RC1",
     "os.version": "バージョン",
     "os.copyright": "Copyright © 2019-{{year}} Yumi Co.",
     "nav.systemProperties": "システムのプロパティ",
@@ -162,7 +162,7 @@
     "system.websiteUpdated": "ウェブサイト更新日：",
     "system.playerUpdated": "ラジオプレイヤー更新日：",
     "system.playerVersion": "ラジオプレイヤーバージョン：",
-    "system.whatsNew": "Star OS 99 Second Edition Beta 2 の新機能",
+    "system.whatsNew": "Star OS 99 Second Edition RC1 の新機能",
     "contact.profileDesc": "24時間年中無休 Future Funk & シティポップ ステーション",
     "contact.directContact": "直接連絡",
     "contact.emailSupport": "メールサポート",

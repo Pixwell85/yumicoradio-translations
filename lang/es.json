@@ -96,7 +96,7 @@
         "name": "Español",
         "flag": "🇪🇸"
     },
-    "os.name": "Yumi Co. Star OS 99 Second Edition Beta 2",
+    "os.name": "Yumi Co. Star OS 99 Second Edition RC1",
     "os.version": "Versión",
     "os.copyright": "Copyright © 2019-{{year}} Yumi Co.",
     "nav.systemProperties": "Propiedades del sistema",
@@ -162,7 +162,7 @@
     "system.websiteUpdated": "Sitio web actualizado:",
     "system.playerUpdated": "Reproductor actualizado:",
     "system.playerVersion": "Versión del reproductor:",
-    "system.whatsNew": "Novedades de Star OS 99 Second Edition Beta 2",
+    "system.whatsNew": "Novedades de Star OS 99 Second Edition RC1",
     "contact.profileDesc": "Estación Future Funk & City Pop 24/7",
     "contact.directContact": "Contacto directo",
     "contact.emailSupport": "Soporte por e-mail",

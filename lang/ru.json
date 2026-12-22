@@ -96,7 +96,7 @@
         "name": "Русский",
         "flag": "🇷🇺"
     },
-    "os.name": "Yumi Co. Star OS 99 Second Edition Beta 2",
+    "os.name": "Yumi Co. Star OS 99 Second Edition RC1",
     "os.version": "Version",
     "os.copyright": "Copyright © 2019-{{year}} Yumi Co.",
     "nav.systemProperties": "Свойства системы",
@@ -162,7 +162,7 @@
     "system.websiteUpdated": "Сайт обновлён:",
     "system.playerUpdated": "Радиоплеер обновлён:",
     "system.playerVersion": "Версия радиоплеера:",
-    "system.whatsNew": "Что нового в Star OS 99 Second Edition Beta 2",
+    "system.whatsNew": "Что нового в Star OS 99 Second Edition RC1",
     "contact.profileDesc": "Радиостанция Future Funk и City Pop 24/7",
     "contact.directContact": "Прямая связь",
     "contact.emailSupport": "Поддержка по электронной почте",
