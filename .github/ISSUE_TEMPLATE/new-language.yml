@@ -1,0 +1,19 @@
+name: Add a language
+description: You would like to translate the website into a new language
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Italiano
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Anything to add?
+  - type: input
+    id: credit
+    attributes:
+      label: Name to show in the Credits window
+      description: Leave empty if you do not want to be credited.

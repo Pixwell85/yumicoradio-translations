@@ -1,0 +1,32 @@
+name: Fix a translation
+description: A text is wrong, unclear or does not fit
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Español
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Text you see now
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Text you suggest
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it on the website?
+      placeholder: In the Live Chat options
+  - type: input
+    id: credit
+    attributes:
+      label: Name to show in the Credits window
+      description: Leave empty if you do not want to be credited.
