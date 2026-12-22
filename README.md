@@ -40,7 +40,7 @@ Each line has a key on the left and a text on the right:
 - **Translate only the text on the right.** Never change the key on the left.
 - **Keep everything between `{{` and `}}` as it is.** The website replaces it, here with a number. You can move it inside the sentence.
 - **Keep tags such as `<strong>` and `</strong>`.**
-- **Keep the quotes and the comma at the end of the line.** For a quotation mark inside a text, write `\"`.
+- **Keep the quotes and the comma at the end of the line.** For quotation marks inside a text, use curly ones such as “ ” or « ».
 - **Keep it short.** Buttons and menus have little room, especially on phones.
 - **Do not translate names:** Yumi Co. Radio, Star OS 99, City Pop, Future Funk, Vaporwave.
 - Use a normal hyphen (-), not a long dash.
