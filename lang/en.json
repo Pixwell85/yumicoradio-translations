@@ -507,6 +507,7 @@
     "chat.themeDark1": "Dark 1",
     "chat.themeDark2": "Dark 2",
     "chat.themeDark3": "Dark 3",
+    "chat.pollNotice": "A poll is running, click here to vote!",
     "chat.reservedNick": "This nickname is reserved. Enter the password:",
     "chat.rememberPassword": "Remember my password on this device",
     "chat.reservedLegend": "Reserved Nickname",

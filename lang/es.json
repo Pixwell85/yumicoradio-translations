@@ -507,6 +507,7 @@
     "chat.themeDark1": "Oscuro 1",
     "chat.themeDark2": "Oscuro 2",
     "chat.themeDark3": "Oscuro 3",
+    "chat.pollNotice": "Hay una encuesta en curso, ¡haz clic aquí para votar!",
     "chat.reservedNick": "Este apodo está reservado. Introduce la contraseña:",
     "chat.rememberPassword": "Recordar mi contraseña en este dispositivo",
     "chat.reservedLegend": "Apodo reservado",

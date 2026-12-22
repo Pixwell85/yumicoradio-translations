@@ -507,6 +507,7 @@
     "chat.themeDark1": "ダーク 1",
     "chat.themeDark2": "ダーク 2",
     "chat.themeDark3": "ダーク 3",
+    "chat.pollNotice": "アンケートを実施中です。ここをクリックして投票してください！",
     "chat.reservedNick": "このニックネームは予約済みです。パスワードを入力してください：",
     "chat.rememberPassword": "このデバイスにパスワードを記憶する",
     "chat.reservedLegend": "予約済みニックネーム",
