@@ -418,6 +418,8 @@
     "clock.time": "Время",
     "clock.prevMonth": "Предыдущий месяц",
     "clock.nextMonth": "Следующий месяц",
+    "clock.format24h": "24-часовой формат",
+    "clock.automatic": "Автоматически",
     "sleep.title": "Таймер сна",
     "sleep.off": "Выключен",
     "sleep.remaining": "Остановка через {{time}}",

@@ -418,6 +418,8 @@
     "clock.time": "Heure",
     "clock.prevMonth": "Mois précédent",
     "clock.nextMonth": "Mois suivant",
+    "clock.format24h": "Format 24 heures",
+    "clock.automatic": "Automatique",
     "sleep.title": "Minuterie",
     "sleep.off": "Désactivée",
     "sleep.remaining": "Arrêt dans {{time}}",

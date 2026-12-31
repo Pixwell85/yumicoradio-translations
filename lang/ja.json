@@ -418,6 +418,8 @@
     "clock.time": "時刻",
     "clock.prevMonth": "前の月",
     "clock.nextMonth": "次の月",
+    "clock.format24h": "24時間表示",
+    "clock.automatic": "自動",
     "sleep.title": "スリープタイマー",
     "sleep.off": "オフ",
     "sleep.remaining": "停止まで {{time}}",

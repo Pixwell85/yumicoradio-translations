@@ -418,6 +418,8 @@
     "clock.time": "Time",
     "clock.prevMonth": "Previous month",
     "clock.nextMonth": "Next month",
+    "clock.format24h": "24-hour clock",
+    "clock.automatic": "Automatic",
     "sleep.title": "Sleep timer",
     "sleep.off": "Off",
     "sleep.remaining": "Stops in {{time}}",
